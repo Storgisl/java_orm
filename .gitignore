@@ -1,0 +1,20 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Maven build
+target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs and temporary files
+*.log
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
